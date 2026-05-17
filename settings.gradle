@@ -1,0 +1,2 @@
+rootProject.name = "WeatherSnap"
+include ':app'
