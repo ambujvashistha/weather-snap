@@ -8,8 +8,8 @@ val SurfaceCard = Color(0xFF1F2018)
 val SurfaceCardElevated = Color(0xFF24251C)
 val SurfaceOutline = Color(0xFF34352B)
 
-val AccentLime = Color(0xFFC7D477)
-val AccentLimeSoft = Color(0xFFA6BC96)
+val AccentLime = Color(0xFFD4E187)
+val AccentLimeSoft = Color(0xFFB8CDA3)
 val AccentDark = Color(0xFF1B1D12)
 
 val HeaderAccentDark = Color(0xFF08382D)

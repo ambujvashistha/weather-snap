@@ -87,7 +87,7 @@ class WeatherViewModel @Inject constructor(
             return
         }
         searchJob = viewModelScope.launch {
-            delay(250)
+            delay(300)
             fetchSuggestions(query)
         }
     }

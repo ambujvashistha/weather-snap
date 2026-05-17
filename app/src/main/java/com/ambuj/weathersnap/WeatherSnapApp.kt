@@ -26,8 +26,8 @@ class WeatherSnapApp : Application() {
         ioScope.launch {
             // Drop draft folders for any draftId that's no longer tracked,
             // and report images that aren't referenced by a saved row.
-            imageFiles.pruneOrphanDrafts(draftRepo.allIds())
-            imageFiles.pruneOrphanReportImages(reportRepo.referencedImagePaths())
+            imageFiles.clearUnusedDraftData(draftRepo.allIds())
+            imageFiles.deleteUnlinkedImages(reportRepo.referencedImagePaths())
         }
     }
 }

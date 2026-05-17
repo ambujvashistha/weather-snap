@@ -119,7 +119,7 @@ fun CameraScreen(
                 exit = fadeOut(tween(280)),
                 modifier = Modifier.fillMaxSize()
             ) {
-                Box(modifier = Modifier.fillMaxSize().background(Color.White.copy(alpha = 0.85f)))
+                Box(modifier = Modifier.fillMaxSize().background(Color.White.copy(alpha = 0.75f)))
             }
 
             CameraTopBar(

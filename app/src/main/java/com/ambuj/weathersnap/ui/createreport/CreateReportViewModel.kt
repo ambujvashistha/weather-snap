@@ -87,7 +87,7 @@ class CreateReportViewModel @Inject constructor(
         _notes.value = value
         notesJob?.cancel()
         notesJob = viewModelScope.launch {
-            delay(400)
+            delay(500)
             persistDraft()
         }
     }

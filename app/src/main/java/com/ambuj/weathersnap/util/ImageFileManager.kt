@@ -47,8 +47,8 @@ class ImageFileManager @Inject constructor(
     suspend fun compress(
         sourcePath: String,
         targetPath: String,
-        quality: Int = 55,
-        maxDimensionPx: Int = 1280
+        quality: Int = 60,
+        maxDimensionPx: Int = 1080
     ): Long = withContext(Dispatchers.IO) {
         val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
         BitmapFactory.decodeFile(sourcePath, bounds)
